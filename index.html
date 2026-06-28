@@ -1,0 +1,1376 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>小腿肌肉静脉血栓形成规范化诊疗：2026中国专家共识要点解读</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    /* ===========================================
+       FIXED 16:9 STAGE: MANDATORY BASE STYLES
+       Include this ENTIRE file in every presentation.
+       Slides are authored at 1920×1080 and scaled as a whole.
+       =========================================== */
+    html,
+    body {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        overflow: hidden;
+        background: var(--stage-bg, #000);
+    }
+
+    .deck-viewport {
+        position: fixed;
+        inset: 0;
+        overflow: hidden;
+        background: var(--stage-bg, #000);
+    }
+
+    .deck-stage {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        transform-origin: 0 0;
+        background: var(--slide-bg, #fff);
+    }
+
+    .slide {
+        position: absolute;
+        inset: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        display: block;
+        visibility: hidden;
+        opacity: 0;
+        pointer-events: none;
+        background: var(--slide-bg, #fff);
+    }
+
+    .slide.active,
+    .slide.visible {
+        visibility: visible;
+        opacity: 1;
+        pointer-events: auto;
+        z-index: 1;
+    }
+
+    img,
+    video,
+    canvas,
+    svg {
+        max-width: 100%;
+        max-height: 100%;
+    }
+
+    .deck-controls {
+        position: fixed;
+        left: 50%;
+        bottom: 22px;
+        transform: translateX(-50%);
+        z-index: 1000;
+    }
+
+    @media print {
+        html,
+        body {
+            width: 1920px;
+            height: auto;
+            overflow: visible;
+            background: #fff;
+        }
+
+        .deck-viewport {
+            position: static;
+            overflow: visible;
+            background: #fff;
+        }
+
+        .deck-stage {
+            position: static;
+            width: auto;
+            height: auto;
+            transform: none !important;
+            background: none;
+        }
+
+        .slide {
+            position: relative;
+            display: block !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+            pointer-events: auto !important;
+            width: 1920px;
+            height: 1080px;
+            break-after: page;
+            page-break-after: always;
+        }
+
+        .slide:last-child {
+            break-after: auto;
+            page-break-after: auto;
+        }
+
+        .deck-controls,
+        .edit-hotzone,
+        .edit-toggle,
+        .status-pill {
+            display: none !important;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+            animation-duration: 0.01ms !important;
+            transition-duration: 0.2s !important;
+        }
+    }
+
+    /* ===========================================
+       THEME TOKENS — BLUE PROFESSIONAL
+       =========================================== */
+    :root {
+      --stage-bg: #f1eee4;
+      --slide-bg: #fdfae7;
+      --bg: #fdfae7;
+      --primary: #1e2bfa;
+      --text: #111111;
+      --text-muted: #6b6b6b;
+      --text-light: #9a9a9a;
+      --accent-light: rgba(30, 43, 250, 0.08);
+      --accent-medium: rgba(30, 43, 250, 0.15);
+      --border: rgba(30, 43, 250, 0.2);
+      --card-bg: rgba(30, 43, 250, 0.04);
+      --positive: #059669;
+      --negative: #dc2626;
+      --shadow: 0 18px 40px rgba(13, 20, 91, 0.06);
+      --font-display: "Space Grotesk", "Noto Sans SC", sans-serif;
+      --font-body: "Inter", "Noto Sans SC", sans-serif;
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
+      --dur: 0.55s;
+    }
+
+    /* ===========================================
+       BASE TYPOGRAPHY + UTILITIES
+       =========================================== */
+    * { box-sizing: border-box; }
+    body { font-family: var(--font-body); color: var(--text); }
+    h1, h2, h3, h4, p, ul { margin: 0; }
+
+    .slide-shell {
+      position: absolute;
+      inset: 0;
+      padding: 74px 92px 84px;
+      background:
+        radial-gradient(circle at 84% 18%, rgba(30, 43, 250, 0.12), transparent 24%),
+        radial-gradient(circle at 12% 86%, rgba(30, 43, 250, 0.08), transparent 30%),
+        var(--bg);
+    }
+
+    .chrome-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 34px;
+      font-family: var(--font-display);
+      font-size: 18px;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+    }
+
+    .chrome-top .brand {
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: var(--accent-light);
+      border: 1px solid var(--border);
+      color: var(--primary);
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .title-xl {
+      font-family: var(--font-display);
+      font-size: 86px;
+      line-height: 1.04;
+      letter-spacing: -0.04em;
+      font-weight: 700;
+    }
+
+    .title-lg {
+      font-family: var(--font-display);
+      font-size: 60px;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      font-weight: 700;
+    }
+
+    .subtitle-lg {
+      font-size: 28px;
+      line-height: 1.58;
+      color: var(--text-muted);
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+    }
+
+    .card.pad-lg { padding: 28px 30px; }
+    .card.pad-md { padding: 22px 24px; }
+    .card.pad-sm { padding: 18px 20px; }
+
+    .small-note {
+      font-size: 15px;
+      line-height: 1.45;
+      color: var(--text-light);
+    }
+
+    .source {
+      font-family: var(--font-display);
+      font-size: 13px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .bullet-list {
+      padding-left: 26px;
+      font-size: 25px;
+      line-height: 1.6;
+      color: var(--text);
+    }
+
+    .bullet-list li + li { margin-top: 10px; }
+    .bullet-list li::marker { color: var(--primary); }
+
+    .metric-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .metric strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 52px;
+      line-height: 1;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .metric span {
+      display: block;
+      font-size: 20px;
+      line-height: 1.5;
+      color: var(--text-muted);
+    }
+
+    .split-2 {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 26px;
+    }
+
+    .split-2-even {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .cards-2, .cards-3, .cards-4 {
+      display: grid;
+      gap: 18px;
+    }
+    .cards-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cards-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .cards-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+    .section-label {
+      font-family: var(--font-display);
+      font-size: 18px;
+      letter-spacing: 0.09em;
+      color: var(--primary);
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+
+    .card h3 {
+      font-family: var(--font-display);
+      font-size: 28px;
+      line-height: 1.18;
+      margin-bottom: 10px;
+      letter-spacing: -0.02em;
+    }
+
+    .card p {
+      font-size: 22px;
+      line-height: 1.55;
+      color: var(--text-muted);
+    }
+
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .flow-step {
+      position: relative;
+      padding: 24px 22px 20px;
+      min-height: 232px;
+    }
+
+    .flow-step .no {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: var(--bg);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .flow-step p {
+      font-size: 20px;
+      line-height: 1.55;
+    }
+
+    .flow-step::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      right: -12px;
+      width: 12px;
+      height: 2px;
+      background: var(--primary);
+      opacity: 0.35;
+    }
+
+    .flow-step:last-child::after { display: none; }
+
+    .bars {
+      display: grid;
+      gap: 16px;
+    }
+
+    .bar-row {
+      display: grid;
+      grid-template-columns: 240px 1fr 84px;
+      gap: 14px;
+      align-items: center;
+      font-size: 21px;
+    }
+
+    .bar-label {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .bar-track {
+      height: 28px;
+      background: var(--accent-light);
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .bar-fill {
+      height: 100%;
+      background: var(--primary);
+      border-radius: 6px;
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 0.9s var(--ease);
+    }
+
+    .slide.visible .bar-fill { transform: scaleX(1); }
+
+    .bar-pct {
+      font-family: var(--font-display);
+      font-size: 18px;
+      color: var(--primary);
+      text-align: right;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 16px;
+    }
+
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 128px 1fr;
+      gap: 18px;
+      align-items: start;
+      padding: 18px 0;
+      border-top: 1px solid rgba(30, 43, 250, 0.15);
+    }
+
+    .timeline-item:first-child { border-top: 0; padding-top: 0; }
+
+    .timeline-year {
+      font-family: var(--font-display);
+      font-size: 32px;
+      line-height: 1;
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .timeline-item p {
+      font-size: 22px;
+      line-height: 1.56;
+      color: var(--text-muted);
+    }
+
+    .do-dont {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .tag-bad, .tag-good {
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-family: var(--font-display);
+      font-size: 15px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .tag-bad {
+      color: var(--negative);
+      background: rgba(220, 38, 38, 0.08);
+      border: 1px solid rgba(220, 38, 38, 0.18);
+    }
+
+    .tag-good {
+      color: var(--positive);
+      background: rgba(5, 150, 105, 0.08);
+      border: 1px solid rgba(5, 150, 105, 0.18);
+    }
+
+    .quote-block {
+      border-left: 4px solid var(--primary);
+      padding-left: 18px;
+      font-size: 28px;
+      line-height: 1.5;
+      color: var(--text);
+    }
+
+    .foot-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    .takeaways {
+      display: grid;
+      gap: 16px;
+    }
+
+    .takeaway {
+      display: grid;
+      grid-template-columns: 44px 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+
+    .takeaway .num {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--primary);
+      color: var(--bg);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 18px;
+    }
+
+    .takeaway strong {
+      display: block;
+      font-size: 26px;
+      line-height: 1.35;
+      margin-bottom: 6px;
+    }
+
+    .takeaway p {
+      font-size: 21px;
+      line-height: 1.55;
+      color: var(--text-muted);
+    }
+
+    .refs {
+      display: grid;
+      gap: 12px;
+    }
+
+    .refs p {
+      font-size: 18px;
+      line-height: 1.5;
+      color: var(--text-muted);
+    }
+
+    .chart-svg text { font-family: var(--font-body); }
+
+    /* ===========================================
+       ANIMATIONS
+       =========================================== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity var(--dur) var(--ease), transform var(--dur) var(--ease);
+    }
+    .slide.visible .reveal {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .slide.visible .reveal:nth-child(1) { transition-delay: 0.08s; }
+    .slide.visible .reveal:nth-child(2) { transition-delay: 0.14s; }
+    .slide.visible .reveal:nth-child(3) { transition-delay: 0.2s; }
+    .slide.visible .reveal:nth-child(4) { transition-delay: 0.26s; }
+    .slide.visible .reveal:nth-child(5) { transition-delay: 0.32s; }
+
+    /* ===========================================
+       PRESENTATION CHROME
+       =========================================== */
+    .deck-controls {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 16px;
+      border-radius: 999px;
+      background: rgba(253, 250, 231, 0.96);
+      border: 1.5px solid var(--border);
+      box-shadow: 0 18px 28px rgba(0, 0, 0, 0.08);
+    }
+
+    .nav-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1.5px solid var(--border);
+      background: var(--bg);
+      color: var(--primary);
+      font-family: var(--font-display);
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    .nav-btn:hover {
+      background: var(--primary);
+      color: var(--bg);
+    }
+
+    .counter {
+      min-width: 74px;
+      text-align: center;
+      font-family: var(--font-display);
+      font-size: 15px;
+      color: var(--text-muted);
+    }
+
+    .progress-wrap {
+      width: 160px;
+      height: 3px;
+      background: var(--accent-light);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .progress-bar {
+      width: 0%;
+      height: 100%;
+      background: var(--primary);
+      transition: width 0.35s ease;
+    }
+
+    .status-pill {
+      position: fixed;
+      right: 24px;
+      bottom: 20px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: rgba(253, 250, 231, 0.96);
+      border: 1.5px solid var(--border);
+      font-family: var(--font-display);
+      font-size: 12px;
+      color: var(--text-muted);
+      z-index: 1000;
+      letter-spacing: 0.05em;
+    }
+
+    /* ===========================================
+       INLINE EDITING
+       =========================================== */
+    .edit-hotzone {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 80px;
+      height: 80px;
+      z-index: 10000;
+      cursor: pointer;
+    }
+
+    .edit-toggle {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: 1.5px solid var(--border);
+      background: rgba(253, 250, 231, 0.96);
+      color: var(--primary);
+      font-size: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+      z-index: 10001;
+      cursor: pointer;
+    }
+
+    .edit-toggle.show,
+    .edit-toggle.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    [data-editable="true"].editing {
+      outline: 2px dashed rgba(30, 43, 250, 0.45);
+      outline-offset: 4px;
+      border-radius: 8px;
+      background: rgba(255,255,255,0.48);
+    }
+  </style>
+</head>
+<body>
+  <div class="edit-hotzone"></div>
+  <button class="edit-toggle" id="editToggle" title="Edit mode (E)">✏</button>
+  <div class="deck-viewport">
+    <main class="deck-stage" id="deckStage">
+
+      <!-- ===========================================
+           SLIDE 01 — COVER
+           =========================================== -->
+      <section class="slide active">
+        <div class="slide-shell">
+          <div class="chrome-top reveal">
+            <div class="brand">CMVT / Consensus Brief</div>
+            <div>2026-06-28 / Internal Clinical Update</div>
+          </div>
+          <div class="split-2" style="grid-template-columns: 1.14fr 0.86fr; align-items: end; height: 840px;">
+            <div>
+              <div class="eyebrow reveal">2026 中国专家共识</div>
+              <h1 class="title-xl reveal" data-editable="true">小腿肌肉静脉血栓形成规范化诊疗：要点解读</h1>
+              <p class="subtitle-lg reveal" data-editable="true" style="margin-top: 28px; max-width: 920px;">
+                这次更新真正带来的变化，不只是一个新术语，而是把 CMVT 的诊断、抗凝决策、护理边界和分层随访都拉回到更统一的临床路径。
+              </p>
+              <div class="metric-grid" style="margin-top: 42px;">
+                <div class="card pad-md metric reveal">
+                  <strong>47–79%</strong>
+                  <span>在确诊 DVT 患者中，CMVT 占比并不低，不能再按“轻型血栓”简单处理。</span>
+                </div>
+                <div class="card pad-md metric reveal">
+                  <strong>2 周</strong>
+                  <span>对暂不抗凝的低危人群，前 2 周是动态超声监测最关键的窗口期。</span>
+                </div>
+                <div class="card pad-md metric reveal">
+                  <strong>5 条线</strong>
+                  <span>术语、诊断、抗凝、护理、转归分层，构成这份共识的核心框架。</span>
+                </div>
+              </div>
+            </div>
+            <div class="card pad-lg reveal" style="min-height: 580px; display: grid; align-content: space-between;">
+              <div>
+                <div class="section-label">本次汇报聚焦</div>
+                <div class="cards-1" style="display:grid; gap:18px;">
+                  <div>
+                    <h3>为什么 CMVT 需要单独规范</h3>
+                    <p>风险虽低于中央型 DVT，但仍有近端蔓延、PE 和 PTS 的临床后果。</p>
+                  </div>
+                  <div>
+                    <h3>哪些患者该抗凝，哪些可以观察</h3>
+                    <p>共识把“个体化抗凝”真正落到了血栓风险与出血风险的平衡上。</p>
+                  </div>
+                  <div>
+                    <h3>护理误区为什么要单独强调</h3>
+                    <p>按摩、热水足浴、急性期 IPC 的误用，正是临床上最容易踩线的地方。</p>
+                  </div>
+                </div>
+              </div>
+              <div class="source">Source: 2026 中国专家共识 + isolated distal DVT reviews</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===========================================
+           SLIDE 02 — WHY IT MATTERS
+           =========================================== -->
+      <section class="slide">
+        <div class="slide-shell">
+          <div class="chrome-top reveal">
+            <div class="brand">01 / Why CMVT matters</div>
+            <div>发生率高，不代表都要积极治疗；风险低，也不代表可以忽略</div>
+          </div>
+          <h2 class="title-lg reveal" data-editable="true" style="max-width: 1200px;">为什么 CMVT 值得单独规范，而不是继续“顺手处理”</h2>
+          <div class="split-2" style="margin-top: 34px; grid-template-columns: 1fr 1fr; align-items: stretch;">
+            <div class="card pad-lg reveal">
+              <div class="section-label">三个现实问题</div>
+              <ul class="bullet-list" data-editable="true">
+                <li>CMVT 是 DVT 的常见亚型，但各中心命名、检查和处理路径差异很大。</li>
+                <li>急性 PE 风险低于中央型 DVT，却仍存在向近端扩展和远期 PTS 的可能。</li>
+                <li>临床最常见的错误不是“不会治”，而是对低危观察和高危抗凝的边界把握不一致。</li>
+              </ul>
+            </div>
+            <div class="card pad-lg reveal">
+              <div class="section-label">这次共识的临床价值</div>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <div class="timeline-year">01</div>
+                  <p>先统一术语，把“小腿肌间静脉血栓”纠正为更准确的“小腿肌肉静脉血栓形成”。</p>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-year">02</div>
+                  <p>用超声联合 D-二聚体，把可疑患者尽量从“症状不典型、容易漏诊”中拉出来。</p>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-year">03</div>
+                  <p>把抗凝、观察和随访都放到风险分层框架里，而不是统一“一刀切”。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card pad-md reveal" style="margin-top: 24px;">
+            <div class="quote-block">CMVT 的核心问题不是“重不重”，而是“哪些人会进展、哪些人会出血、哪些护理动作会帮倒忙”。</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===========================================
+           SLIDE 03 — TERMINOLOGY
+           =========================================== -->
+      <section class="slide">
+        <div class="slide-shell">
+          <div class="chrome-top reveal">
+            <div class="brand">02 / Terminology</div>
+            <div>术语统一是后续诊疗路径统一的入口</div>
+          </div>
+          <h2 class="title-lg reveal">命名先统一：从“小腿肌间静脉血栓”改为“CMVT”</h2>
+          <div class="split-2-even" style="margin-top: 34px;">
+            <div class="card pad-lg reveal">
+              <div class="tag-bad">不再推荐</div>
+              <h3>小腿肌间静脉血栓</h3>
+              <p style="margin-top: 10px;">这个说法长期使用，但在解剖学上并不够精确，容易把真正病变部位表述模糊化。</p>
+              <svg class="chart-svg" viewBox="0 0 560 270" style="margin-top: 26px;">
+                <rect x="28" y="28" width="504" height="196" rx="16" fill="rgba(220,38,38,0.05)" stroke="rgba(220,38,38,0.16)"/>
+                <text x="58" y="78" font-size="22" fill="#dc2626" font-family="Space Grotesk" font-weight="700">Problem</text>
+                <text x="58" y="120" font-size="24" fill="#111">“肌间”不是这次共识希望保留的标准术语</text>
+                <text x="58" y="162" font-size="20" fill="#6b6b6b">它不能准确对应比目鱼肌静脉、腓肠肌静脉这类肌肉静脉结构</text>
+              </svg>
+            </div>
+            <div class="card pad-lg reveal">
+              <div class="tag-good">推荐术语</div>
+              <h3>小腿肌肉静脉血栓形成<br>calf muscle venous thrombosis, CMVT</h3>
+              <p style="margin-top: 10px;">共识把术语改准的意义，不只是字面变化，而是让临床交流、超声报告和护理路径都回到同一套语言体系。</p>
+              <svg class="chart-svg" viewBox="0 0 560 270" style="margin-top: 26px;">
+                <rect x="28" y="28" width="504" height="196" rx="16" fill="rgba(5,150,105,0.05)" stroke="rgba(5,150,105,0.16)"/>
+                <text x="58" y="78" font-size="22" fill="#059669" font-family="Space Grotesk" font-weight="700">Why it matters</text>
+                <text x="58" y="120" font-size="24" fill="#111">术语统一后，风险评估、超声追踪与护理记录更容易标准化</text>
+                <text x="58" y="162" font-size="20" fill="#6b6b6b">这是后续“谁观察、谁抗凝、谁随访”的共同起点</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===========================================
+           SLIDE 04 — DIAGNOSIS
+           =========================================== -->
+      <section class="slide">
+        <div class="slide-shell">
+          <div class="chrome-top reveal">
+            <div class="brand">03 / Diagnosis</div>
+            <div>首选超声，联合 D-二聚体提高敏感度与特异度</div>
+          </div>
+          <h2 class="title-lg reveal">诊断路径并不复杂：超声优先，D-二聚体做筛查协同</h2>
+          <div class="flow" style="margin-top: 34px;">
+            <div class="card flow-step reveal">
+              <div class="no">1</div>
+              <h3>先识别可疑患者</h3>
+              <p>多数 CMVT 症状并不典型，常见只是小腿酸胀、局部疼痛或轻度肿胀。</p>
+            </div>
+            <div class="card flow-step reveal">
+              <div class="no">2</div>
+              <h3>首选超声检查</h3>
+              <p>可疑 CMVT 且需要影像学评估时，超声仍然是最直接、最实用的首选手段。</p>
+            </div>
+            <div class="card flow-step reveal">
+              <div class="no">3</div>
+              <h3>D-二聚体做协同筛查</h3>
+              <p>D-二聚体可以帮助筛查，但不能代替影像学判断，更适合和超声一起使用。</p>
+            </div>
+            <div class="card flow-step reveal">
+              <div class="no">4</div>
+              <h3>把结果放回分层框架</h3>
+              <p>关键不是“查出没有”，而是血栓长度、直径、位置、症状和高危因素如何共同解释。</p>
+            </div>
+          </div>
+          <div class="split-2" style="margin-top: 28px;">
+            <div class="card pad-lg reveal">
+              <div class="section-label">优选组合</div>
+              <svg class="chart-svg" viewBox="0 0 700 250">
+                <rect x="24" y="40" width="180" height="120" rx="18" fill="rgba(30,43,250,0.07)" stroke="rgba(30,43,250,0.2)"/>
+                <rect x="260" y="40" width="180" height="120" rx="18" fill="rgba(30,43,250,0.07)" stroke="rgba(30,43,250,0.2)"/>
+                <rect x="496" y="40" width="180" height="120" rx="18" fill="#1e2bfa"/>
+                <text x="72" y="95" font-size="30" fill="#111" font-family="Space Grotesk" font-weight="700">症状 / 体征</text>
+                <text x="310" y="95" font-size="30" fill="#111" font-family="Space Grotesk" font-weight="700">超声</text>
+                <text x="538" y="95" font-size="30" fill="#fdfae7" font-family="Space Grotesk" font-weight="700">D-二聚体</text>
+                <text x="164" y="106" font-size="32" fill="#1e2bfa">+</text>
+                <text x="400" y="106" font-size="32" fill="#1e2bfa">+</text>
+                <text x="104" y="145" font-size="20" fill="#6b6b6b">发现“谁值得查”</text>
+                <text x="310" y="145" font-size="20" fill="#6b6b6b">确认 / 追踪</text>
+                <text x="538" y="145" font-size="20" fill="#fdfae7">提高筛查价值</text>
+              </svg>
+            </div>
+            <div class="card pad-lg reveal">
+              <div class="section-label">临床记忆点</div>
+              <ul class="bullet-list">
+                <li>CMVT 容易漏诊，不是因为不会查，而是因为症状太轻。</li>
+                <li>超声是首选；D-二聚体更适合作为筛查和风险补充。</li>
+                <li>动态超声的价值，往往大于单次“有或没有”的结论。</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===========================================
+           SLIDE 05 — ANTICOAG INDICATION
+           =========================================== -->
+      <section class="slide">
+        <div class="slide-shell">
+          <div class="chrome-top reveal">
+            <div class="brand">04 / Anticoagulation threshold</div>
+            <div>不是所有 CMVT 都要抗凝，也不是所有 CMVT 都能放心观察</div>
+          </div>
+          <h2 class="title-lg reveal">抗凝决策的核心：同时看血栓进展风险和出血风险</h2>
+          <div class="do-dont" style="margin-top: 34px;">
+            <div class="card pad-lg reveal">
+              <div class="tag-good">建议抗凝</div>
+              <ul class="bullet-list">
+                <li>有症状：局部疼痛、肿胀、皮温升高。</li>
+                <li>血栓长度 &gt; 5 cm，直径 &gt; 7 mm，累及多支静脉，或靠近近端深静脉。</li>
+                <li>合并高龄、卧床、活动性肿瘤、遗传性易栓症、近期手术创伤、长期制动等高危因素。</li>
+                <li>动态超声提示向近端扩展或体积增大。</li>
+              </ul>
+            </div>
+            <div class="card pad-lg reveal">
+              <div class="tag-bad">不建议立即抗凝</div>
+              <ul class="bullet-list">
+                <li>出血高风险：血小板减少、凝血功能障碍、近期大出血等。</li>
+                <li>低危孤立性 CMVT：血栓短、小、症状轻、D-二聚体阴性、无明确高危背景。</li>
+                <li>这类患者更重要的是前 2 周超声动态监测，而不是“先上药再说”。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="card pad-md reveal" style="margin-top: 24px;">
+            <div class="quote-block">这份共识最重要的态度，不是扩大抗凝，而是把“该治的治好，不该治的看准”。</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===========================================
+           SLIDE 06 — REGIMENS
+           =========================================== -->
+      <section class="slide">
+        <div class="slide-shell">
+          <div class="chrome-top reveal">
+            <div class="brand">05 / Regimen & duration</div>
+            <div>DOAC 为主，疗程跟风险走，不再默认一套打天下</div>
+          </div>
+          <h2 class="title-lg reveal">抗凝方案和疗程：重点不是记药名，而是记住 4–6 周和 ≥3 个月的分界</h2>
+          <div class="split-2" style="margin-top: 34px;">
+            <div class="card pad-lg reveal">
+              <div class="section-label">常用方案</div>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <div class="timeline-year">急性期</div>
+                  <p>依诺肝素 1 mg/kg q12h；或利伐沙班 15 mg bid；或阿哌沙班 10 mg bid。</p>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-year">随后</div>
+                  <p>转入维持：利伐沙班 20 mg qd、阿哌沙班 5 mg bid，或依诺肝素预防剂量。</p>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-year">低危</div>
+                  <p>多数疗程可落在 4–6 周。</p>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-year">高危</div>
+                  <p>高龄、活动性肿瘤、血栓复发史、持续制动等，考虑延长到 ≥3 个月。</p>
+                </div>
+              </div>
+            </div>
+            <div class="card pad-lg reveal">
+              <div class="section-label">疗程逻辑图</div>
+              <div class="bars">
+                <div class="bar-row">
+                  <div class="bar-label">低危 CMVT</div>
+                  <div class="bar-track"><div class="bar-fill" style="width: 40%;"></div></div>
+                  <div class="bar-pct">4–6周</div>
+                </div>
+                <div class="bar-row">
+                  <div class="bar-label">症状性 / 负荷较高</div>
+                  <div class="bar-track"><div class="bar-fill" style="width: 68%;"></div></div>
+                  <div class="bar-pct">个体化</div>
+                </div>
+                <div class="bar-row">
+                  <div class="bar-label">持续高危因素</div>
+                  <div class="bar-track"><div class="bar-fill" style="width: 92%;"></div></div>
+                  <div class="bar-pct">≥3月</div>
+                </div>
+              </div>
+              <p style="margin-top: 30px; font-size: 23px; line-height: 1.58;">
+                这次共识的关键词是 <strong style="color:var(--text)">DOAC 为基础的个体化治疗</strong>，而不是机械地把所有患者都拉到相同疗程。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===========================================
+           SLIDE 07 — INTERVENTION
+           =========================================== -->
+      <section class="slide">
+        <div class="slide-shell">
+          <div class="chrome-top reveal">
+            <div class="brand">06 / Intervention boundary</div>
+            <div>CMVT 的介入边界很窄，常规溶栓并不被支持</div>
+          </div>
+          <h2 class="title-lg reveal">介入与滤器：这份共识真正强调的是“少做”，而不是“多做”</h2>
+          <div class="split-2-even" style="margin-top: 34px;">
+            <div class="card pad-lg reveal">
+              <div class="tag-good">可以考虑的场景</div>
+              <p style="font-size: 24px; line-height: 1.62;">
+                对需要抗凝但因出血风险暂时不能立即启动抗凝的患者，建议在 <strong style="color:var(--text)">2 周内动态做多普勒超声</strong>。如果血栓扩展至近端静脉，再考虑更积极的防栓策略。
+              </p>
+              <p style="font-size: 22px; line-height: 1.58; margin-top: 18px; color: var(--text-muted);">
+                当 CMVT 已明确扩展到近端静脉，且抗凝确实受限时，可考虑下腔静脉滤器。
+              </p>
+            </div>
+            <div class="card pad-lg reveal">
+              <div class="tag-bad">不推荐常规做的事</div>
+              <p style="font-size: 24px; line-height: 1.62;">
+                <strong style="color:var(--text)">不推荐对 CMVT 常规进行溶栓治疗。</strong>
+              </p>
+              <p style="font-size: 22px; line-height: 1.58; margin-top: 18px; color: var(--text-muted);">
+                这背后的逻辑很清楚：CMVT 的整体风险并不足以支持把侵入性治疗常规化，而真正应该提高强度的，是动态监测和风险分层。
+              </p>
+            </div>
+          </div>
+          <div class="card pad-md reveal" style="margin-top: 24px;">
+            <div class="quote-block">临床边界可以概括成一句话：除非已经接近“不能抗凝又正在进展”的情形，否则 CMVT 不该轻易走向介入化。</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===========================================
+           SLIDE 08 — NURSING DONTS
+           =========================================== -->
+      <section class="slide">
+        <div class="slide-shell">
+          <div class="chrome-top reveal">
+            <div class="brand">07 / Nursing pitfalls</div>
+            <div>护理部分是这份共识最容易马上改变日常做法的一段</div>
+          </div>
+          <h2 class="title-lg reveal">护理要点里，最值得先记住的是三个“不推荐”</h2>
+          <div class="cards-3" style="margin-top: 34px;">
+            <div class="card pad-lg reveal">
+              <div class="tag-bad">不推荐</div>
+              <h3>局部深度按摩、推拿或按压</h3>
+              <p>急性期和亚急性期都不建议对患侧小腿做这类操作，避免机械刺激血栓部位。</p>
+            </div>
+            <div class="card pad-lg reveal">
+              <div class="tag-bad">不推荐</div>
+              <h3>热水足浴</h3>
+              <p>急性期和亚急性期不建议。只有慢性期、超声明确血栓已完全机化稳定后，才可用于缓解症状。</p>
+            </div>
+            <div class="card pad-lg reveal">
+              <div class="tag-bad">不推荐</div>
+              <h3>急性期使用 IPC</h3>
+              <p>间歇充气加压治疗在急性期不推荐，避免在血栓尚未稳定时增加局部干预强度。</p>
+            </div>
+          </div>
+          <div class="card pad-lg reveal" style="margin-top: 24px;">
+            <div class="section-label">这三条为什么重要</div>
+            <p style="font-size: 24px; line-height: 1.62;">
+              它们并不是“护理细节”，而是把临床上最常见、最习惯性、也最容易在病区里被默认执行的动作，明确划到禁区之外。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===========================================
+           SLIDE 09 — EARLY MOBILIZATION
+           =========================================== -->
+      <section class="slide">
+        <div class="slide-shell">
+          <div class="chrome-top reveal">
+            <div class="brand">08 / Mobilization & compression</div>
+            <div>不是长期卧床，而是在充分抗凝和稳定后尽早活动</div>
+          </div>
+          <h2 class="title-lg reveal">早期活动和压力治疗：关键是时机，不是越多越好</h2>
+          <div class="split-2-even" style="margin-top: 34px;">
+            <div class="card pad-lg reveal">
+              <div class="tag-good">推荐</div>
+              <h3>尽早下床活动 / 踝泵运动</h3>
+              <p>在已经启动充分抗凝且病情稳定后，推荐尽早下床活动，或在指导下开展床上主动活动，促进静脉回流。</p>
+              <p style="margin-top: 16px;">真正要避免的是揉捏、过度牵拉患侧小腿，而不是让患者长期静卧。</p>
+            </div>
+            <div class="card pad-lg reveal">
+              <div class="tag-good">推荐</div>
+              <h3>梯度压力袜</h3>
+              <p>急性期及症状明显者，建议使用踝部压力 15–30 mmHg 的梯度压力袜。</p>
+              <p style="margin-top: 16px;">对于慢性期预防 PTS，压力等级可进一步考虑 20–30 mmHg。</p>
+            </div>
+          </div>
+          <div class="card pad-lg reveal" style="margin-top: 24px;">
+            <div class="section-label">一句话理解</div>
+            <p style="font-size: 28px; line-height: 1.54; color: var(--text);">
+              共识并不是鼓励“静养”，而是要求在风险可控前提下尽快恢复正确的静脉回流方式。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===========================================
+           SLIDE 10 — OUTCOMES
+           =========================================== -->
+      <section class="slide">
+        <div class="slide-shell">
+          <div class="chrome-top reveal">
+            <div class="brand">09 / Outcomes & follow-up</div>
+            <div>转归不同，处理策略也不同；关键在于超声追踪</div>
+          </div>
+          <h2 class="title-lg reveal">转归与分层管理：最需要记住的是谁可以观察，谁必须及时升级处理</h2>
+          <div class="cards-2" style="margin-top: 34px;">
+            <div class="card pad-lg reveal">
+              <h3>自然消退 / 低危观察</h3>
+              <p>孤立性、短段、轻症、D-二聚体阴性、无恶性肿瘤或易栓背景的患者，自然消散率较高，可暂免抗凝。</p>
+              <p style="margin-top: 14px;">诊断后连续 2 周每周 1 次超声，是这类患者最关键的管理动作。</p>
+            </div>
+            <div class="card pad-lg reveal">
+              <h3>治疗后溶解</h3>
+              <p>抗凝期间需要关注 INR、APTT、D-二聚体和血常规；2 周、4 周、3 个月是评估血栓缩小和血流再通的重要节点。</p>
+            </div>
+            <div class="card pad-lg reveal">
+              <h3>血栓蔓延 / 需要升级</h3>
+              <p>如果 2 周内超声提示血栓向近端扩展，或高危背景下持续进展，即使原始血栓直径不大，也应及时进入抗凝路径。</p>
+            </div>
+            <div class="card pad-lg reveal">
+              <h3>PE / PTS</h3>
+              <p>合并遗传性易栓症并发生 PE 的患者，抗凝往往需要延长至 6–12 个月；慢性期需要用梯度压力袜和超声随访来预防 PTS。</p>
+            </div>
+          </div>
+          <div class="card pad-md reveal" style="margin-top: 22px;">
+            <div class="quote-block">对 CMVT 来说，“随访做得好不好”，有时比“当天给没给药”更能决定最终路径。</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===========================================
+           SLIDE 11 — TAKEAWAYS + REFERENCES
+           =========================================== -->
+      <section class="slide">
+        <div class="slide-shell">
+          <div class="chrome-top reveal">
+            <div class="brand">10 / Key takeaways</div>
+            <div>把共识变成病区和门诊里能立刻执行的动作</div>
+          </div>
+          <h2 class="title-lg reveal">最后带走 5 句话就够了</h2>
+          <div class="foot-grid" style="margin-top: 32px;">
+            <div class="card pad-lg reveal">
+              <div class="takeaways">
+                <div class="takeaway">
+                  <div class="num">1</div>
+                  <div>
+                    <strong>先把术语讲准：CMVT，不再笼统说“肌间静脉血栓”。</strong>
+                    <p>术语统一，是报告、随访和护理路径统一的入口。</p>
+                  </div>
+                </div>
+                <div class="takeaway">
+                  <div class="num">2</div>
+                  <div>
+                    <strong>超声是首选，D-二聚体更适合作为协同筛查。</strong>
+                    <p>单次检查很重要，但动态超声更重要。</p>
+                  </div>
+                </div>
+                <div class="takeaway">
+                  <div class="num">3</div>
+                  <div>
+                    <strong>抗凝不是默认动作，而是基于进展风险和出血风险的平衡。</strong>
+                    <p>低危可观察，高危要规范抗凝。</p>
+                  </div>
+                </div>
+                <div class="takeaway">
+                  <div class="num">4</div>
+                  <div>
+                    <strong>护理禁忌要记牢：不按摩、不热水足浴、急性期不 IPC。</strong>
+                    <p>这些往往是最常见也最容易忽略的误区。</p>
+                  </div>
+                </div>
+                <div class="takeaway">
+                  <div class="num">5</div>
+                  <div>
+                    <strong>CMVT 的关键不只是治，而是看得准、分得清、追得上。</strong>
+                    <p>前 2 周超声随访，是整套路径里最有操作价值的节点。</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card pad-lg reveal" style="display:grid; align-content:space-between;">
+              <div>
+                <div class="section-label">公开参考</div>
+                <div class="refs">
+                  <p>1. 2026 中国专家共识：小腿肌肉静脉血栓形成规范化诊疗与护理。</p>
+                  <p>2. Tang Y, Luo Z, Ye X. <em>Isolated distal deep vein thrombosis: Diagnosis and management.</em> Science Progress. 2025. PMID: 40956909.</p>
+                  <p>3. Potere N, Ageno W. <em>How to treat isolated distal deep vein thrombosis.</em> Pol Arch Intern Med. 2023. PMID: 37548526.</p>
+                  <p>4. Skeik N, et al. <em>Literature review of distal deep vein thrombosis.</em> J Vasc Surg Venous Lymphat Disord. 2021. PMID: 33578030.</p>
+                </div>
+              </div>
+              <div class="small-note">建议与本院超声、抗凝和护理流程结合使用。</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <div class="deck-controls" aria-label="presentation controls">
+    <button class="nav-btn" id="prevBtn" title="Previous slide">‹</button>
+    <div class="counter" id="slideCounter">1 / 11</div>
+    <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+    <button class="nav-btn" id="nextBtn" title="Next slide">›</button>
+  </div>
+
+  <div class="status-pill">← → / Space / 鼠标滚轮 / 触控切换</div>
+
+  <script>
+    /* ===========================================
+       SLIDE PRESENTATION CONTROLLER
+       =========================================== */
+    class SlidePresentation {
+      constructor() {
+        this.slides = Array.from(document.querySelectorAll('.slide'));
+        this.currentSlide = 0;
+        this.stage = document.getElementById('deckStage');
+        this.counter = document.getElementById('slideCounter');
+        this.progressBar = document.getElementById('progressBar');
+        this.touchStartX = 0;
+        this.touchEndX = 0;
+        this.wheelLock = false;
+        this.setupStageScale();
+        this.setupKeyboardNav();
+        this.setupTouchNav();
+        this.setupWheelNav();
+        this.setupButtons();
+        this.setupHashSync();
+        const initial = this.readHashIndex();
+        this.showSlide(initial);
+      }
+
+      setupStageScale() {
+        const scale = () => {
+          const factor = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+          const x = (window.innerWidth - 1920 * factor) / 2;
+          const y = (window.innerHeight - 1080 * factor) / 2;
+          this.stage.style.transform = `translate(${x}px, ${y}px) scale(${factor})`;
+        };
+        scale();
+        window.addEventListener('resize', scale);
+      }
+
+      setupKeyboardNav() {
+        document.addEventListener('keydown', (e) => {
+          if (e.target.getAttribute('contenteditable') === 'true') return;
+          if (['ArrowRight', 'PageDown', ' '].includes(e.key)) {
+            e.preventDefault();
+            this.next();
+          }
+          if (['ArrowLeft', 'PageUp'].includes(e.key)) {
+            e.preventDefault();
+            this.prev();
+          }
+          if (e.key === 'Home') this.showSlide(0);
+          if (e.key === 'End') this.showSlide(this.slides.length - 1);
+        });
+      }
+
+      setupTouchNav() {
+        document.addEventListener('touchstart', (e) => {
+          this.touchStartX = e.changedTouches[0].screenX;
+        }, { passive: true });
+        document.addEventListener('touchend', (e) => {
+          this.touchEndX = e.changedTouches[0].screenX;
+          const dx = this.touchEndX - this.touchStartX;
+          if (Math.abs(dx) < 60) return;
+          if (dx < 0) this.next();
+          else this.prev();
+        }, { passive: true });
+      }
+
+      setupWheelNav() {
+        document.addEventListener('wheel', (e) => {
+          if (this.wheelLock) return;
+          if (Math.abs(e.deltaY) < 12) return;
+          this.wheelLock = true;
+          if (e.deltaY > 0) this.next();
+          else this.prev();
+          setTimeout(() => this.wheelLock = false, 650);
+        }, { passive: true });
+      }
+
+      setupButtons() {
+        document.getElementById('prevBtn').addEventListener('click', () => this.prev());
+        document.getElementById('nextBtn').addEventListener('click', () => this.next());
+      }
+
+      setupHashSync() {
+        window.addEventListener('hashchange', () => {
+          const index = this.readHashIndex();
+          if (index !== this.currentSlide) this.showSlide(index);
+        });
+      }
+
+      readHashIndex() {
+        const raw = (window.location.hash || '').replace('#', '');
+        const n = Number(raw);
+        if (!Number.isFinite(n) || n < 1) return 0;
+        return Math.min(this.slides.length - 1, n - 1);
+      }
+
+      showSlide(index) {
+        this.currentSlide = Math.max(0, Math.min(index, this.slides.length - 1));
+        this.slides.forEach((slide, i) => {
+          slide.classList.toggle('active', i === this.currentSlide);
+          slide.classList.toggle('visible', i === this.currentSlide);
+        });
+        this.counter.textContent = `${this.currentSlide + 1} / ${this.slides.length}`;
+        this.progressBar.style.width = `${((this.currentSlide + 1) / this.slides.length) * 100}%`;
+        history.replaceState(null, '', `#${this.currentSlide + 1}`);
+      }
+
+      next() { this.showSlide(this.currentSlide + 1); }
+      prev() { this.showSlide(this.currentSlide - 1); }
+    }
+
+    /* ===========================================
+       INLINE EDITOR
+       =========================================== */
+    class InlineEditor {
+      constructor() {
+        this.isActive = false;
+        this.editables = Array.from(document.querySelectorAll('[data-editable="true"]'));
+        this.key = 'cmvt-2026-consensus-deck-edits';
+        this.restore();
+      }
+
+      toggleEditMode() {
+        this.isActive = !this.isActive;
+        document.getElementById('editToggle').classList.toggle('active', this.isActive);
+        this.editables.forEach((el) => {
+          el.contentEditable = this.isActive ? 'true' : 'false';
+          el.classList.toggle('editing', this.isActive);
+        });
+        if (!this.isActive) this.save();
+      }
+
+      save() {
+        const payload = this.editables.map((el) => el.innerHTML);
+        localStorage.setItem(this.key, JSON.stringify(payload));
+      }
+
+      restore() {
+        const raw = localStorage.getItem(this.key);
+        if (!raw) return;
+        try {
+          const payload = JSON.parse(raw);
+          payload.forEach((html, i) => {
+            if (this.editables[i]) this.editables[i].innerHTML = html;
+          });
+        } catch (_) {}
+      }
+    }
+
+    const deck = new SlidePresentation();
+    const editor = new InlineEditor();
+    const hotzone = document.querySelector('.edit-hotzone');
+    const editToggle = document.getElementById('editToggle');
+    let hideTimeout = null;
+
+    hotzone.addEventListener('mouseenter', () => {
+      clearTimeout(hideTimeout);
+      editToggle.classList.add('show');
+    });
+    hotzone.addEventListener('mouseleave', () => {
+      hideTimeout = setTimeout(() => {
+        if (!editor.isActive) editToggle.classList.remove('show');
+      }, 400);
+    });
+    editToggle.addEventListener('mouseenter', () => clearTimeout(hideTimeout));
+    editToggle.addEventListener('mouseleave', () => {
+      hideTimeout = setTimeout(() => {
+        if (!editor.isActive) editToggle.classList.remove('show');
+      }, 400);
+    });
+    hotzone.addEventListener('click', () => editor.toggleEditMode());
+    editToggle.addEventListener('click', () => editor.toggleEditMode());
+    document.addEventListener('keydown', (e) => {
+      if ((e.key === 'e' || e.key === 'E') && e.target.getAttribute('contenteditable') !== 'true') {
+        editor.toggleEditMode();
+      }
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 's') {
+        e.preventDefault();
+        editor.save();
+      }
+    });
+    document.addEventListener('input', (e) => {
+      if (e.target.getAttribute('contenteditable') === 'true') editor.save();
+    });
+  </script>
+</body>
+</html>
